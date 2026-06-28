@@ -4,7 +4,7 @@
   "description": "## Goal",
   "main": "index.js",
   "scripts": {
-    "live": "live-server src --verbose",
+    "live": "npx live-server src --verbose",
     "dev": "npm run live"
   },
   "author": "",
