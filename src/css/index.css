@@ -201,12 +201,9 @@ main h2 {
   margin-left: 20px;
 }
 
-.foot_navbar a:hover{
-  color: #e63946;
-}
-
-.foot_navbar li {
-  list-style: none;
+.foot_navbar img {
+  width: 50px;
+  height: auto;
 }
 
 @media (max-width: 600px) {
