@@ -142,6 +142,51 @@ main h2 {
   align-items: center;
 }
 
+.project-container {
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+  gap: 20px;
+  align-items: stretch
+}
+
+.projectContainer1, .projectContainer2 {
+  flex: 1;
+  max-width: 400px;
+  border: #a8dadc solid 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.language {
+  width: auto;
+  height: auto;
+  background-color: #a8dadc;
+  border-radius: 5px;
+  padding: 0 10px;
+  display: inline-block;
+  color:#555;
+  margin-top: 10px;
+}
+
+
+.site {
+  width: auto;
+  height: auto;
+  border: double 5px #a8dadc;
+  border-radius: 5px;
+  padding: 0 10px;
+  display: inline-block;
+  color:#555;
+  margin-top: 10px;
+  
+}
+
+.site:hover{
+  background-color: #e63946;
+  color: white;
+}
+
 .workExperience {
   position: relative;
   padding-left: 40px;
@@ -180,8 +225,8 @@ main h2 {
   margin-left: 10px;
 }
 
-.timeline-item h3 {
-  display: inline-block;
+.timeline-item h3,
+.timeline-item h4 {
   transition: 0.3s ease;
   transform-origin: left center;
 }
@@ -193,6 +238,7 @@ main h2 {
 }
 
 .timeline-item:hover h3,
+.timeline-item:hover h4,
 .timeline-item:hover li {
   transform: scale(1.1);
 }
