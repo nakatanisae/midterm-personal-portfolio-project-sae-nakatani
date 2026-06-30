@@ -142,15 +142,19 @@ main h2 {
   align-items: center;
 }
 
-.project-container {
+.project-container,
+.skill {
   display: flex;
-  justify-content: center;
+  justify-content: space-evenly;
   padding: 0 24px;
   gap: 20px;
-  align-items: stretch
+  align-items: stretch;
+  color: #555;
+  margin-bottom: 20px;
 }
 
-.projectContainer1, .projectContainer2 {
+.projectContainer1, .projectContainer2, 
+.skill_language, .skill_soft {
   flex: 1;
   max-width: 400px;
   border: #a8dadc solid 5px;
@@ -185,6 +189,11 @@ main h2 {
 .site:hover{
   background-color: #e63946;
   color: white;
+}
+
+
+.skill_soft li {
+  margin-left: 24px;
 }
 
 .workExperience {
