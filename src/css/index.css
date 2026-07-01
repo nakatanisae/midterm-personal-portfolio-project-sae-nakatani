@@ -16,7 +16,7 @@ body {
   padding: 20px;
 }
 
-#header {
+.header {
   position: sticky;
   top: 0;
 }
