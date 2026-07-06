@@ -308,7 +308,7 @@ main h2 {
   transition: 0.3s ease;
 }
 
-@media (769px <= width <= 1024px) {
+@media (768px <= width <= 1024px) {
  
   .introduction {
   display: flex;
@@ -318,8 +318,7 @@ main h2 {
 
 }
 
-
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   body {
     padding: 0;
   }
