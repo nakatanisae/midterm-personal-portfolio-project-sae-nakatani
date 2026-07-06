@@ -270,7 +270,7 @@ main h2 {
 }
 
 .foot_navbar img:hover{
-   transform: scale(1.2);
+  opacity: 0.5;
   transition: 0.3s ease;
 }
 
