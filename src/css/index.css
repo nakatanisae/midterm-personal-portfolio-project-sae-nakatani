@@ -104,6 +104,12 @@ main h2 {
   margin: 0 auto;
 }
 
+.text-box {
+  flex-direction: column;
+  flex: 1;
+  margin: 5px 0;
+}
+
 .photo-box {
   flex: 1;
   position: relative;
@@ -177,16 +183,13 @@ main h2 {
 }
 
 
-.site {
-  width: auto;
+.projectImage {
+  width: 100%;
   height: auto;
-  border: double 5px #a8dadc;
+  margin: 10px 0;
+  box-sizing: border-box;
+  max-height: 247px;
   border-radius: 5px;
-  padding: 0 10px;
-  display: inline-block;
-  color:#555;
-  margin-top: 10px;
-  
 }
 
 .site:hover{
